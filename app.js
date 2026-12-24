@@ -159,9 +159,9 @@ function content(stop) {
     }
     case 'leaders':
       return table(Object.entries(players).sort((a,b)=>b[1].wins-a[1].wins)
-        .map(([name,p])=>[name,p.wins,p.perfect,p.cards.at(-1).total]),[],['Player','Wins','100s','Best'])
+        .map(([name,p])=>[name,p.games,p.wins,p.perfect,p.average,p.cards.at(-1).total]),[],['Player','Games','Wins','100s','Avg','Best'])
     case 'ticket':
-      return `<img src="cards/${player.art}.svg" alt=""><div>${table([['Games',player.games],['Wins',player.wins],['Perfect taps',player.perfect],['Best',player.cards.at(-1).total],['Best continent',player.continent]])}</div>`
+      return `<img src="cards/${player.art}.svg" alt=""><div>${table([['Games',player.games],['Wins',player.wins],['Perfect taps',player.perfect],['Average score',player.average],['Best',player.cards.at(-1).total],['Best continent',player.continent]])}</div>`
   }
 }
 function render(stop){
@@ -169,10 +169,10 @@ function render(stop){
   const src = 'cards/'+stop.city+'.svg'
   const sharedCard = shared.includes(stop) || stop.type==='leaders'
   const stamp = sharedCard ? 'group' : picker.value.toLowerCase()
-  card.innerHTML = `<div class="meta"><span>MapTapWrap / 2026</span></div>
+  card.innerHTML = `<div class="postage"><div class="meta"><span>MapTapWrap / 2026</span></div>
     <img class="stamp" src="cards/stamp-${stamp}.svg" alt="${sharedCard ? 'Group' : picker.value}">
     <div class="mark">${stop.date}<br>2026</div>
-    <h2 class="${stop.title.length>22?'long':''}">${stop.title}</h2>
+    <h2 class="${stop.title.length>22?'long':''}">${stop.title}</h2></div>
     <div class="content ${stop.type}">${content(stop)}${['sheet','streak','comeback'].includes(stop.type)?celebration():''}</div>
     <footer><span>${stop.type==='ticket'?'Thanks for flying with us':city}</span>✈ &nbsp; Par avion</footer>`
   $('#front source').srcset = 'cards/'+stop.city+'-portrait.svg'

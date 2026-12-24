@@ -44,7 +44,7 @@ const scores = (cities,values) => cities.map((name,i)=>[name,values[i]])
 const cuba = ['Holguín','Santiago de Cuba','Havana','Camagüey','Havana']
 const players = {
   Akshith: {
-    continent:'North America',games:57, wins:9, perfect:34, art:'villa',
+    average:902.1,continent:'North America',games:57, wins:9, perfect:34, art:'villa',
     cards:[
       note('shanghai','11 DEC','The Akshith Method','Find a densely populated area. Tap.\nIn 14 tries in China, you scored a 98, a 99 and a 100.','Works more often than you’d think.'),
       country('canada','Canada',[98,100,100,80,97,100],
@@ -60,7 +60,7 @@ const players = {
     ]
   },
   Anna: {
-    continent:'Europe',games:68,wins:19,perfect:53,art:'resolute',
+    average:917.4,continent:'Europe',games:68,wins:19,perfect:53,art:'resolute',
     cards:[
       timeline('mutsamudu','11 NOV','Anna, please explain','You beat the other three guesses combined by 57.',
         [['','Akshith',7],['','Maria',17],['','Ryan',18],['','Anna',99]],''),
@@ -73,7 +73,7 @@ const players = {
     ]
   },
   Olivia: {
-    continent:'North America',games:30,wins:1,perfect:2,art:'noumea',
+    average:855.5,continent:'North America',games:30,wins:1,perfect:2,art:'noumea',
     cards:[
       note('grytviken','21 NOV','Islands should be illegal','You got 8 out of 100 in Grytviken.\nAt least you beat Anna.','She got 6.'),
       country('uk','United Kingdom',[98,98,94,91,97,86],
@@ -89,7 +89,7 @@ const players = {
     ]
   },
   Maria: {
-    continent:'North America',games:68,wins:8,perfect:18,art:'villa',
+    average:896.3,continent:'North America',games:68,wins:8,perfect:18,art:'villa',
     cards:[
       {type:'near',city:'wonsan',date:'25 NOV',title:'So close',count:33,
         caption:'You scored 99 almost twice as often as you scored 100.'},
@@ -106,7 +106,7 @@ const players = {
     ]
   },
   Ryan: {
-    continent:'Europe',games:68,wins:10,perfect:46,art:'plymouth',
+    average:899.7,continent:'Europe',games:68,wins:10,perfect:46,art:'plymouth',
     cards:[
       duel('plymouth','13 DEC','The Mayflower speedrun','December 13 in England. December 17 in Massachusetts.',[['Plymouth',100],['Plymouth Rock',100]],'Nobody else got either one perfect.'),
       country('cuba','Cuba',[99,98,100,98,100],cuba),
@@ -118,7 +118,7 @@ const players = {
     ]
   },
   Zac: {
-    continent:'Europe',games:61,wins:21,perfect:64,art:'resolute',
+    average:925.8,continent:'Europe',games:61,wins:21,perfect:64,art:'resolute',
     cards:[
       {type:'first',city:'rovaniemi',date:'16 OCT',title:'Geography is a bullshit imperialist construct'},
       country('swift','Canada',[100,100,100,100,96,98,100],
