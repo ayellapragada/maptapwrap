@@ -3,12 +3,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>MapTapWrap · 2026</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=orbit2">
 <main>
 <header><span>The group chat atlas</span><select aria-label="Choose your recap"><option value="">Select your name</option></select></header>
 <article>
 <h1>MapTapWrap 2026</h1>
-<svg viewBox="0 253 720 505" aria-hidden="true">
+<div id="sky" aria-hidden="true">
+<div id="flight">
+<svg viewBox="-360 -252.5 720 505">
 <defs>
   <path id="glint" d="M0 -28 Q3 -3 21 0 Q3 3 0 28 Q-3 3 -21 0 Q-3 -3 0 -28"/>
   <radialGradient id="shade" cx="32%" cy="24%" r="79%">
@@ -17,8 +19,7 @@
     <stop offset="1" stop-color="#054451" stop-opacity=".26"/>
   </radialGradient>
 </defs>
-<g transform="translate(360 505)">
-<g id="flight" transform="rotate(-19)">
+<g id="farOrbit">
 <g id="wind" opacity="0" fill="none" stroke-linecap="round" stroke-width="5">
   <path stroke="#087769" d="M-235 -79 A248 248 0 0 1 -54 -242 M235 79 A248 248 0 0 1 54 242"/>
   <path stroke="#dd703c" d="M-205 -165 A263 263 0 0 1 -117 -236 M205 165 A263 263 0 0 1 117 236"/>
@@ -27,25 +28,28 @@
 <ellipse rx="337" ry="76" fill="none" stroke="#152e45" stroke-width="2"/>
 <ellipse rx="328" ry="66" fill="none" stroke="#152e45" stroke-width="2"/>
 <path id="wakeBack" class="wake"/>
-<g id="earth">
-<foreignObject x="-229" y="-229" width="458" height="458"><canvas width="540" height="540" style="width:458px;height:458px"></canvas></foreignObject>
+</g>
+</svg>
+<canvas width="540" height="540"></canvas>
+<svg viewBox="-360 -252.5 720 505">
+<g id="nearOrbit">
 <circle r="229" fill="url(#shade)"/>
 <g id="pin" visibility="hidden"><circle r="22" fill="none" stroke="#fff2cc" stroke-width="3"/><circle r="10" fill="#ffbd46" stroke="#152e45" stroke-width="5"/></g>
-</g>
 <path d="M-346 0 a346 86 0 0 0 692 0" fill="none" stroke="#fff2cc" stroke-width="4" />
 <path d="M-337 0 a337 76 0 0 0 674 0" fill="none" stroke="#152e45" stroke-width="4" />
 <path d="M-328 0 a328 66 0 0 0 656 0" fill="none" stroke="#152e45" stroke-width="4" />
 <path id="wakeFront" class="wake"/>
 <path id="plane" d="M230 52l46 -8 -36 -42 13 -4 62 39 32 -4q26 3 0 12l-32 5 -49 55 -14 1 25 -50 -44 5 -14 16 -7 1 4 -23 -12 -20 8 -1Z" fill="#152e45" stroke="#fff2cc" stroke-width="3" />
 </g>
-<g id="sparkles" fill="#ed8d28">
+</svg>
+</div>
+<svg viewBox="-360 -252.5 720 505" id="sparkles" fill="#ed8d28">
   <use href="#glint" x="-261" y="-128"/>
   <use href="#glint" x="284" y="105"/>
   <use href="#glint" x="242" y="154" fill="#087769"/>
   <use href="#glint" x="-307" y="-70" fill="#087769"/>
-</g>
-</g>
 </svg>
+</div>
 <div id="cover">Around the world in 69 days. Nice.<label></label></div>
 <div id="mail" hidden>
 <picture id="front" hidden><source media="(max-width:600px) and (orientation:portrait)"><img alt=""></picture>
@@ -61,5 +65,5 @@
 <script src="land.js"></script>
 <script src="globe.js"></script>
 <script src="trips.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=orbit2"></script>
 </html>

@@ -1,7 +1,8 @@
 const $ = selector => document.querySelector(selector)
 const article = $('article'), back = $('#back'), next = $('#next')
 const front = $('#front'), card = $('section'), picker = $('select')
-const earth = $('#earth'), plane = $('#plane'), pin = $('#pin')
+const farOrbit = $('#farOrbit'), nearOrbit = $('#nearOrbit')
+const plane = $('#plane'), pin = $('#pin')
 const phone = matchMedia('(max-width: 600px) and (orientation: portrait)')
 const motion = matchMedia('(prefers-reduced-motion: reduce)')
 const draw = createGlobe($('canvas'),land)
@@ -46,7 +47,7 @@ function fly(landing=false) {
     const eased = t<.1 ? -.018*Math.sin(t*5*Math.PI) : 1-1.018*(1-u)**3*(1+3*u)
     const speed = 6.75*u*(1-u)**2
     const bank = Math.sin(t*2*Math.PI)*Math.sin(t*Math.PI)
-    flight.setAttribute('transform','rotate('+(-19+bank*21)+') scale('+(1+.14*speed)+')')
+    flight.style.transform = `rotate(${-19+bank*21}deg) scale(${1+.14*speed})`
     wind.setAttribute('opacity',speed)
     wind.setAttribute('transform','rotate('+(-210*eased)+')')
     turns = from + (to-from)*eased
@@ -59,8 +60,8 @@ function fly(landing=false) {
     longitude = (lon0 + delta*eased)%360
     draw(latitude,longitude,t<1)
     plane.setAttribute('transform', 'translate('+346*x+' '+86*y+') rotate('+heading+') scale('+scale+') translate(-285 -49)')
-    if (y < 0 && plane.nextElementSibling !== earth) earth.before(plane)
-    if (y >= 0 && plane.nextElementSibling) earth.parentNode.append(plane)
+    const orbit = y < 0 ? farOrbit : nearOrbit
+    if (plane.parentNode !== orbit) orbit.append(plane)
     if(landing && t===1 && !motion.matches){
       // Leave the orbit on its left side and approach the destination from below.
       const descent = Math.min(1,(elapsed-1350)/360)

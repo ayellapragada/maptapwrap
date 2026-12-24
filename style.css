@@ -16,11 +16,19 @@ button:active{transform:translateY(2px)}
 article{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;cursor:pointer;text-align:center;user-select:none;touch-action:manipulation}
 h1,h2,p{margin:0}
 h1{font-size:min(10.9vw,9svh,79px);font-weight:900;letter-spacing:-.065em;white-space:nowrap}
-article>svg{width:100%;height:clamp(165px,45svh,480px);overflow:visible}
+/* Use one coordinate frame for both halves of the orbit and the canvas. */
+#sky{container-type:size;display:grid;place-items:center}
+#flight,#sparkles{grid-area:1/1;width:min(100cqw,142.57426cqh);aspect-ratio:720/505}
+#flight{position:relative;transform:rotate(-19deg)}
+#flight svg,#flight canvas{position:absolute;inset:0;margin:auto}
+#flight svg,#sparkles{overflow:visible}
+#flight svg{width:100%;height:100%}
+#flight canvas{width:calc(100% * 458 / 720);height:calc(100% * 458 / 505)}
+article>#sky{width:100%;height:clamp(165px,45svh,480px);overflow:visible}
 #cover{font:italic clamp(20px,3.6svh,32px) Georgia,serif;padding:12px 0}
 #cover label{display:block;margin-top:14px;color:var(--sea)}
 .post h1{font-size:min(8vw,5svh,45px)}
-.post>svg{height:clamp(115px,26svh,290px)}
+.post>#sky{height:clamp(115px,26svh,290px)}
 #mail{width:min(100%,74svh);container-type:inline-size;perspective:1300px;margin:12px auto 18px;display:grid;grid-template-columns:minmax(0,1fr)}
 #mail[hidden],#front[hidden]{display:none}
 #front,section{width:100%;grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 4px 0 #15384a20,0 10px 21px #63490021}
@@ -122,7 +130,7 @@ td span{position:relative;display:inline-block}
  @keyframes glint{0%,100%{opacity:0;transform:scale(.15) rotate(-25deg)}38%{opacity:1;transform:scale(1.22) rotate(0deg)}}
  @keyframes ripple{0%{transform:scale(.3)}65%{transform:scale(3.6);opacity:0}66%{transform:scale(1);opacity:0}}
 
- article>svg{transition:height .4s}
+ article>#sky{transition:height .4s}
  article:not(.reset) #front,article:not(.reset) section{transition:transform .67s cubic-bezier(.27,.66,.26,1)}
  .turn.post #mail{animation:arrive .68s .18s backwards}
  .flipped .mark,.end .mark{animation:stamp .32s .48s backwards}
@@ -226,11 +234,11 @@ td span{position:relative;display:inline-block}
  #back{width:44px;padding:0}
  #next{width:49%;padding:0 4px;min-height:clamp(44px,5.5dvh,50px)}
  article{position:relative;min-height:0}
- article>svg{height:48%;width:94%}
+ article>#sky{height:48%;width:94%}
  .post h1{display:none}
  .post{overflow:clip;justify-content:center;align-items:center}
- .post>svg{position:absolute;inset:0;margin:auto;height:65%}
- .post:not(.airborne):not(.leaving)>svg{opacity:0}
+ .post>#sky{position:absolute;inset:0;margin:auto;height:65%}
+ .post:not(.airborne):not(.leaving)>#sky{opacity:0}
  .post.airborne #mail{visibility:hidden}
  #mail{position:relative;flex:none;width:min(100%,60dvh);height:auto;aspect-ratio:680/846;margin:0;grid-template-rows:minmax(0,1fr)}
  #front{display:flex;flex-direction:column;overflow:hidden;border:1.7cqw solid var(--card)}
@@ -281,8 +289,8 @@ td span{position:relative;display:inline-block}
  }
  .post.landed:not(.leaving) #plane{opacity:0}
  @media(prefers-reduced-motion:no-preference){
-  .post>svg{transition:opacity .14s}
-  .post.landed:not(.leaving)>svg{transition-delay:.4s}
+  .post>#sky{transition:opacity .14s}
+  .post.landed:not(.leaving)>#sky{transition-delay:.4s}
   .post.airborne #sparkles use,.turn.post #mail{animation:none}
   .post.landed:not(.end) #mail{animation:flyIn .54s cubic-bezier(.2,.76,.25,1.08) backwards}
   .post.landed #sparkles use{animation:glint .65s both}
