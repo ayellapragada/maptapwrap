@@ -158,8 +158,8 @@ function content(stop) {
         }).join('')+'</tbody></table>'+pen(stop.ink)
     }
     case 'leaders':
-      return table(Object.entries(players).sort((a,b)=>b[1].wins-a[1].wins)
-        .map(([name,p])=>[name,p.games,p.wins,p.perfect,p.average,p.cards.at(-1).total]),[],['Player','Games','Wins','100s','Avg','Best'])
+      return table(Object.entries(players).sort((a,b)=>b[1].average-a[1].average)
+        .map(([name,p])=>[name,p.average,p.games,p.wins,p.perfect,p.cards.at(-1).total]),[],['Player','Avg','Games','Wins','100s','Best']) + celebration()
     case 'ticket':
       return `<img src="cards/${player.art}.svg" alt=""><div>${table([['Games',player.games],['Wins',player.wins],['Perfect taps',player.perfect],['Average score',player.average],['Best',player.cards.at(-1).total],['Best continent',player.continent]])}</div>`
   }

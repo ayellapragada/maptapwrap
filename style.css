@@ -75,7 +75,25 @@ td span{position:relative;display:inline-block}
 .comeback tr.me{z-index:1;background:var(--sea);color:var(--card)}
 .comeback td{padding:.42cqw .7cqw}
 .leaders th{font-size:1.9cqw}
+.leaders{--launch:3.45s}
+.leaders tbody{counter-reset:place}
+.leaders tbody tr{counter-increment:place}
+.leaders td:first-child::before{content:counter(place);display:inline-block;width:3.4cqw;text-align:center;margin-right:1cqw;font:bold .83em Menlo,monospace;color:var(--sea)}
 .leaders tr.me{background:#f3dfac}
+.leaders td:nth-child(2){font-size:3.45cqw;color:var(--sea)}
+.leaders th:nth-child(2){color:var(--red)}
+.leaders tbody tr:first-child{background:var(--ink);color:var(--card)}
+.leaders tbody tr:first-child td:nth-child(2),.leaders tbody tr:first-child td:first-child::before{color:#ffcf62}
+.leaders tbody tr.me:first-child{box-shadow:inset .6cqw 0 #ffcf62}
+.leaders td:last-child,.leaders th:last-child{padding-right:.9cqw}
+@media(prefers-reduced-motion:no-preference){
+ .flipped .leaders tbody tr{animation:riseIn .42s calc(2.55s - var(--row)*.42s) backwards}
+ .flipped .leaders tbody tr:first-child{animation-delay:3.25s;animation-duration:.56s}
+ @keyframes riseIn{
+  0%{opacity:0;transform:translateY(90%) scale(.96)}
+  62%{opacity:1;transform:translateY(-9%) scale(1.015)}
+ }
+}
 .ticket{display:grid;grid-template-columns:40% 1fr;align-items:center;gap:3cqw}
 .ticket img{width:100%;height:auto;transform:rotate(-4deg);border:3px solid white;box-shadow:0 2px 5px #15384a40}
 
@@ -184,7 +202,7 @@ td span{position:relative;display:inline-block}
    70%{opacity:.9}
    100%{opacity:0;transform:translate(var(--x),13cqw) rotate(calc(var(--spin)*2))}
  }
- .flipped :is(.sheet,.ranking,.streak,.first,.leaders,.ticket) tbody tr{animation:slideRow .36s calc(.38s + var(--row)*.105s) backwards}
+ .flipped :is(.sheet,.ranking,.streak,.first,.ticket) tbody tr{animation:slideRow .36s calc(.38s + var(--row)*.105s) backwards}
  @keyframes slideRow{from{opacity:0;transform:translateX(-6cqw)}75%{transform:translateX(.8cqw)}}
  .flipped .sheet .total b{animation:scorePop .54s .98s backwards}
  .flipped .streak td:last-child{color:var(--red);animation:scorePop .36s calc(.6s + var(--row)*.15s) backwards}
@@ -246,7 +264,8 @@ td span{position:relative;display:inline-block}
  .near .totals{position:absolute;bottom:12%;left:0;right:0;margin:0;font-size:4.25cqw}
  .postage{min-height:20cqw}
  .leaders th{font-size:2.6cqw;letter-spacing:0}
- .leaders td{font-size:3.4cqw;padding:1.7cqw 0}
+ .leaders td{font-size:3.4cqw;padding:2.35cqw 0}
+ .leaders td:nth-child(2){font-size:4.1cqw}
  .ticket{display:flex;justify-content:center;gap:4cqw}
  .ticket img{width:41%;margin:0 auto}
  .ticket>div{width:100%}
