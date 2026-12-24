@@ -82,9 +82,6 @@ td span{position:relative;display:inline-block}
 .leaders tr.me{background:#f3dfac}
 .leaders td:nth-child(2){font-size:3.45cqw;color:var(--sea)}
 .leaders th:nth-child(2){color:var(--red)}
-.leaders tbody tr:first-child{background:var(--ink);color:var(--card)}
-.leaders tbody tr:first-child td:nth-child(2),.leaders tbody tr:first-child td:first-child::before{color:#ffcf62}
-.leaders tbody tr.me:first-child{box-shadow:inset .6cqw 0 #ffcf62}
 .leaders td:last-child,.leaders th:last-child{padding-right:.9cqw}
 @media(prefers-reduced-motion:no-preference){
  .flipped .leaders tbody tr{animation:riseIn .42s calc(2.55s - var(--row)*.42s) backwards}
