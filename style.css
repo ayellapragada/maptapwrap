@@ -207,7 +207,7 @@ td span{position:relative;display:inline-block}
    70%{opacity:.9}
    100%{opacity:0;transform:translate(var(--x),13cqw) rotate(calc(var(--spin)*2))}
  }
- .flipped :is(.sheet,.ranking,.streak,.first,.ticket) tbody tr{animation:slideRow .36s calc(.38s + var(--row)*.105s) backwards}
+ .flipped :is(.sheet,.ranking,.streak,.first,.guests,.ticket) tbody tr{animation:slideRow .36s calc(.38s + var(--row)*.105s) backwards}
  @keyframes slideRow{from{opacity:0;transform:translateX(-6cqw)}75%{transform:translateX(.8cqw)}}
  .flipped .sheet .total b{animation:scorePop .54s .98s backwards}
  .flipped .streak td:last-child{color:var(--red);animation:scorePop .36s calc(.6s + var(--row)*.15s) backwards}
@@ -298,4 +298,22 @@ td span{position:relative;display:inline-block}
   @keyframes flyIn{from{transform:translateX(-120vw) rotate(-6deg)}}
   @keyframes sendOff{to{transform:translateX(120vw) rotate(6deg)}}
  }
+}
+
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:3cqw}
+.boards caption{font:bold 2.6cqw Menlo,monospace;color:var(--red);text-transform:uppercase;padding-bottom:1cqw}
+.boards th{text-align:left;color:inherit;font:inherit;text-transform:none;letter-spacing:0}
+.boards td{padding:.48cqw 1cqw}
+.boards td:first-child{color:var(--sea);width:20%;font:700 2.4cqw Menlo,monospace}
+.boards .guest{background:#f3dfac;font-weight:bold}
+.guests .pen{margin-inline:auto;font-size:3.4cqw}
+@media(max-width:600px) and (orientation:portrait){
+ .boards caption,.boards td:first-child{font-size:3cqw}
+ .boards td,.boards th{font-size:3.75cqw;padding-block:1.45cqw}
+ .guests .pen{font-size:4.5cqw}
+}
+@media(min-width:601px){
+ .guests{gap:.7cqw;margin-block:.5cqw 1cqw}
+ .boards th,.boards td{padding-block:.3cqw;font-size:2.55cqw}
+ .guests .pen{font-size:3cqw}
 }

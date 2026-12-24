@@ -28,8 +28,11 @@ const shared = [
   timeline('hoboken','14 NOV','The one thing we can all agree on',
     '345 rounds. Only once did everyone who played score 100.',
     ['Akshith','Anna','Maria','Ryan','Zac'].map(name=>['',name,100]),''),
-  note('orleans','05 DEC','Special guest appearances',
-    'Jesse played once. Beat Akshith 886–824.\nJill played once. Beat Akshith 912–901.','Thanks for stopping by.'),
+  {type:'guests',city:'orleans',date:'05 DEC',title:'Special guest appearances',
+    days:[
+      {date:'Nov 25',guest:'Jesse',rows:[['Anna', 938], ['Ryan', 919], ['Maria', 918], ['Zac', 897], ['Jesse', 886], ['Olivia', 859], ['Akshith', 824]]},
+      {date:'Dec 5',guest:'Jill',rows:[['Anna', 975], ['Zac', 974], ['Ryan', 965], ['Maria', 960], ['Olivia', 924], ['Jill', 912], ['Akshith', 901]]}
+    ]},
   duel('halifax','08 NOV','30–30–1','Anna and Zac played 61 games together.',
     [['Anna','30 wins'],['Zac','30 wins']],'The other time, they both got 971.')
 ]

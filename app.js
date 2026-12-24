@@ -158,6 +158,12 @@ function content(stop) {
           return `<tr class="${name===picker.value?'me':''}" style="--start:${stop.rows.indexOf(row)-i}"><td>${name}</td><td>${before}</td><td>${(total-before)/3} × 3</td><td>${total}</td></tr>`
         }).join('')+'</tbody></table>'+pen(stop.ink)
     }
+    case 'guests':
+      return '<div class="boards">'+stop.days.map(day=>
+        `<table><caption>${day.date}</caption><tbody>${day.rows.map(([name,score],i)=>
+          `<tr class="${name===day.guest?'guest':''}" style="--row:${i}"><td>${i+1}</td><th scope="row">${name}</th><td>${score}</td></tr>`
+        ).join('')}</tbody></table>`
+      ).join('')+'</div>'+pen('Thanks for stopping by.')
     case 'leaders':
       return table(Object.entries(players).sort((a,b)=>b[1].average-a[1].average)
         .map(([name,p])=>[name,p.average,p.games,p.wins,p.perfect,p.cards.at(-1).total]),[],['Player','Avg','Games','Wins','100s','Best']) + celebration()
