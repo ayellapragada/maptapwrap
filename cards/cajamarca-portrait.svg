@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 -450 680 920" width="680" height="920">
+<g fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-weight="900">
+<rect x="0" y="-450" width="800" height="451" fill="#85cfc7"/>
+<text x="98" y="-303" font-size="108" letter-spacing="-3">Cajamarca</text>
+<text x="102" y="-252" font-size="24" letter-spacing="5">PERU</text>
+<path fill="#fff1cd" d="M55 -36L534 -137 55 -28ZM55 -24L537 -133 55 -19Z"/>
+<path transform="translate(536 -139) rotate(-10) scale(.8)" d="M0 0l44 -6 -35 -39 14 -2 64 38 39 -2q28 8 0 14l-39 1 -62 43 -14 -1 34 -40 -46 -3 -13 12 -10 0 8 -17 -8 -19 10 0Z"/>
+<path d="M65 -168h218l-59 -4 -45 -13 -38 11Z M368 -37h270l-64 -5 -78 -10 -33 9Z" fill="#fff1cd" opacity=".48"/>
+</g>
+<rect x="0" y="0" width="800" height="470" fill="#85cfc7"/>
+<circle cx="616" cy="130" r="100" fill="#ffbd46"/>
+<path d="M0 310L128 204 207 268 369 151 427 207 585 98 800 282V470H0Z" fill="#17647b"/>
+<path d="M470 186L585 98 706 202 603 145 620 177 565 137Z M300 201L369 151 421 203 367 175Z" fill="#fff1cd"/>
+<path d="M0 192Q250 326 650 214T820 196V470H0Z" fill="#112f45"/>
+<path d="M0 274Q410 423 800 234v44Q410 457 0 304Z" fill="#38b6ac"/>
+<path d="M0 316Q410 465 800 276v44Q410 499 0 346Z" fill="#17647b"/>
+<path d="M0 358Q410 507 800 318v44Q410 541 0 388Z" fill="#ffbd46"/>
+<path d="M0 400Q410 549 800 360v44Q410 583 0 430Z" fill="#ed482a"/>
+<rect x="496" y="233" width="179" height="115" fill="#fff1cd"/>
+<rect x="461" y="191" width="77" height="156" fill="#ffbd46"/>
+<path d="M455 191l45 -66 45 66Z" fill="#ed482a"/>
+<rect x="481" y="211" width="37" height="50" fill="#112f45"/>
+<rect x="646" y="191" width="77" height="156" fill="#ffbd46"/>
+<path d="M640 191l45 -66 45 66Z" fill="#ed482a"/>
+<rect x="666" y="211" width="37" height="50" fill="#112f45"/>
+<circle cx="592" cy="284" r="19" fill="#ed482a"/>
+<rect x="574" y="311" width="36" height="38" fill="#112f45"/>
+</svg>

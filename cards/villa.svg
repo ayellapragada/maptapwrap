@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470">
+<rect x="0" y="0" width="800" height="470" fill="#91d7dd"/>
+<circle cx="596" cy="133" r="92" fill="#fff1cd"/>
+<path d="M0 310L128 204 207 268 369 151 427 207 585 98 800 282V470H0Z" fill="#5597b8"/>
+<path d="M470 186L585 98 706 202 603 145 620 177 565 137Z M300 201L369 151 421 203 367 175Z" fill="#fff1cd"/>
+<path d="M0 281L800 190V470H0Z" fill="#fff1cd"/>
+<path d="M0 409L674 315 481 379 800 344V470H0Z" fill="#38b6ac"/>
+<rect x="208" y="260" width="111" height="66" fill="#ed482a"/>
+<rect x="223" y="280" width="40" height="20" fill="#112f45"/>
+<rect x="283" y="271" width="22" height="55" fill="#112f45"/>
+<rect x="202" y="251" width="123" height="12" fill="#112f45"/>
+<rect x="360" y="260" width="111" height="66" fill="#ed482a"/>
+<rect x="375" y="280" width="40" height="20" fill="#112f45"/>
+<rect x="435" y="271" width="22" height="55" fill="#112f45"/>
+<rect x="354" y="251" width="123" height="12" fill="#112f45"/>
+<rect x="497" y="260" width="111" height="66" fill="#ed482a"/>
+<rect x="512" y="280" width="40" height="20" fill="#112f45"/>
+<rect x="572" y="271" width="22" height="55" fill="#112f45"/>
+<rect x="491" y="251" width="123" height="12" fill="#112f45"/>
+<rect x="678" y="150" width="6" height="155" fill="#112f45"/>
+<path d="M678 150l-103 23 103 15Z" fill="#ed482a"/>
+<text x="36" y="88" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="62" font-weight="900" letter-spacing="-3">Villa las Estrellas</text>
+<text x="36" y="123" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="21" font-weight="900" letter-spacing="5">ANTARCTICA</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470">
+<rect x="0" y="0" width="800" height="470" fill="#86d8cc"/>
+<circle cx="608" cy="141" r="97" fill="#ffbd46"/>
+<path d="M0 272Q150 160 282 245T800 167V470H0Z" fill="#17647b"/>
+<rect x="0" y="282" width="800" height="188" fill="#2f9b9c"/>
+<path d="M637 353l63 2 -50 2Z" fill="#fff1cd"/>
+<path d="M476 351l24 2 -50 2Z" fill="#fff1cd"/>
+<path d="M115 383l78 2 -50 2Z" fill="#fff1cd"/>
+<path d="M389 427l31 2 -50 2Z" fill="#fff1cd"/>
+<path d="M13 343l70 2 -50 2Z" fill="#17647b"/>
+<path d="M186 387l38 2 -50 2Z" fill="#fff1cd"/>
+<path d="M142 446l97 2 -50 2Z" fill="#17647b"/>
+<path d="M129 321l18 2 -50 2Z" fill="#fff1cd"/>
+<path d="M214 343l39 2 -50 2Z" fill="#fff1cd"/>
+<path d="M296 368l43 2 -50 2Z" fill="#fff1cd"/>
+<path d="M186 464l43 2 -50 2Z" fill="#17647b"/>
+<path d="M305 293l64 2 -50 2Z" fill="#17647b"/>
+<path d="M169 325l51 2 -50 2Z" fill="#fff1cd"/>
+<path d="M339 365l95 2 -50 2Z" fill="#fff1cd"/>
+<path d="M610 461l61 2 -50 2Z" fill="#fff1cd"/>
+<path d="M317 378l57 2 -50 2Z" fill="#17647b"/>
+<path d="M713 368l41 2 -50 2Z" fill="#17647b"/>
+<path d="M483 468l40 2 -50 2Z" fill="#fff1cd"/>
+<path d="M262 293l63 2 -50 2Z" fill="#17647b"/>
+<path d="M18 428l71 2 -50 2Z" fill="#17647b"/>
+<path d="M385 436l19 2 -50 2Z" fill="#17647b"/>
+<path d="M47 469l41 2 -50 2Z" fill="#fff1cd"/>
+<path d="M121 350l77 2 -50 2Z" fill="#17647b"/>
+<path d="M524 378l85 2 -50 2Z" fill="#17647b"/>
+<path d="M794 406l31 2 -50 2Z" fill="#17647b"/>
+<path d="M302 297l73 2 -50 2Z" fill="#fff1cd"/>
+<path d="M213 375l83 2 -50 2Z" fill="#17647b"/>
+<path d="M151 375l53 2 -50 2Z" fill="#fff1cd"/>
+<path d="M319 463l58 2 -50 2Z" fill="#17647b"/>
+<path d="M181 308l98 2 -50 2Z" fill="#fff1cd"/>
+<path d="M0 370L260 350 348 383 516 344 636 302 800 321V470H0Z" fill="#112f45"/>
+<path d="M513 343L548 132H620L659 324Z" fill="#fff1cd"/>
+<path d="M584 136H620L659 324 599 336Z" fill="#f8be79"/>
+<rect x="537" y="130" width="94" height="22" fill="#ed482a"/>
+<rect x="550" y="79" width="68" height="51" fill="#112f45"/>
+<rect x="557" y="87" width="53" height="31" fill="#ffbd46"/>
+<path d="M528 80L584 37 641 80Z" fill="#ed482a"/>
+<rect x="563" y="266" width="24" height="63" fill="#112f45"/>
+<path d="M584 152L0 233V177Z" fill="#fff1cd88"/>
+<path d="M39 383l78 -24 68 22 -74 -6Z" fill="#17647b"/>
+<path d="M240 403l78 -24 68 22 -74 -6Z" fill="#17647b"/>
+<path d="M474 395l78 -24 68 22 -74 -6Z" fill="#17647b"/>
+<path d="M562 361l78 -24 68 22 -74 -6Z" fill="#17647b"/>
+<text x="36" y="88" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-3">Halifax</text>
+<text x="36" y="123" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="21" font-weight="900" letter-spacing="5">NOVA SCOTIA</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470">
+<rect x="0" y="0" width="800" height="470" fill="#fcad66"/>
+<path d="M0 310L128 204 207 268 369 151 427 207 585 98 800 282V470H0Z" fill="#112f45"/>
+<path d="M470 186L585 98 706 202 603 145 620 177 565 137Z M300 201L369 151 421 203 367 175Z" fill="#fff1cd"/>
+<rect x="0" y="275" width="800" height="195" fill="#17647b"/>
+<path d="M136 309l58 2 -50 2Z" fill="#fff1cd"/>
+<path d="M494 330l88 2 -50 2Z" fill="#fff1cd"/>
+<path d="M425 400l62 2 -50 2Z" fill="#17647b"/>
+<path d="M678 437l27 2 -50 2Z" fill="#fff1cd"/>
+<path d="M243 464l65 2 -50 2Z" fill="#fff1cd"/>
+<path d="M358 384l53 2 -50 2Z" fill="#17647b"/>
+<path d="M117 457l88 2 -50 2Z" fill="#17647b"/>
+<path d="M36 421l96 2 -50 2Z" fill="#17647b"/>
+<path d="M97 356l87 2 -50 2Z" fill="#17647b"/>
+<path d="M594 356l63 2 -50 2Z" fill="#fff1cd"/>
+<path d="M429 385l90 2 -50 2Z" fill="#17647b"/>
+<path d="M478 317l38 2 -50 2Z" fill="#17647b"/>
+<path d="M577 403l43 2 -50 2Z" fill="#fff1cd"/>
+<path d="M623 304l62 2 -50 2Z" fill="#fff1cd"/>
+<path d="M391 308l59 2 -50 2Z" fill="#fff1cd"/>
+<path d="M333 442l90 2 -50 2Z" fill="#17647b"/>
+<path d="M439 391l46 2 -50 2Z" fill="#17647b"/>
+<path d="M298 403l66 2 -50 2Z" fill="#17647b"/>
+<path d="M162 433l94 2 -50 2Z" fill="#17647b"/>
+<path d="M758 358l81 2 -50 2Z" fill="#17647b"/>
+<path d="M425 286l58 2 -50 2Z" fill="#17647b"/>
+<path d="M503 354l36 2 -50 2Z" fill="#17647b"/>
+<path d="M24 312l97 2 -50 2Z" fill="#17647b"/>
+<path d="M251 356l23 2 -50 2Z" fill="#fff1cd"/>
+<path d="M401 284l79 2 -50 2Z" fill="#17647b"/>
+<path d="M249 402l22 2 -50 2Z" fill="#fff1cd"/>
+<path d="M501 349l37 2 -50 2Z" fill="#17647b"/>
+<path d="M300 407l95 2 -50 2Z" fill="#17647b"/>
+<path d="M530 446l95 2 -50 2Z" fill="#fff1cd"/>
+<path d="M16 313l56 2 -50 2Z" fill="#17647b"/>
+<path d="M0 412L800 317V470H0Z" fill="#fff1cd"/>
+<circle cx="120" cy="317" r="21" fill="#112f45"/>
+<rect x="99" y="317" width="42" height="81" fill="#112f45"/>
+<circle cx="120" cy="377" r="21" fill="#112f45"/>
+<rect x="109" y="329" width="22" height="57" fill="#fff1cd"/>
+<path d="M138 311l25 8 -25 3Z" fill="#ffbd46"/>
+<circle cx="195" cy="317" r="21" fill="#112f45"/>
+<rect x="174" y="317" width="42" height="81" fill="#112f45"/>
+<circle cx="195" cy="377" r="21" fill="#112f45"/>
+<rect x="184" y="329" width="22" height="57" fill="#fff1cd"/>
+<path d="M213 311l25 8 -25 3Z" fill="#ffbd46"/>
+<circle cx="570" cy="317" r="21" fill="#112f45"/>
+<rect x="549" y="317" width="42" height="81" fill="#112f45"/>
+<circle cx="570" cy="377" r="21" fill="#112f45"/>
+<rect x="559" y="329" width="22" height="57" fill="#fff1cd"/>
+<path d="M588 311l25 8 -25 3Z" fill="#ffbd46"/>
+<text x="36" y="88" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-3">Grytviken</text>
+<text x="36" y="123" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="21" font-weight="900" letter-spacing="5">SOUTH GEORGIA</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470">
+<rect x="0" y="0" width="800" height="470" fill="#9dded4"/>
+<circle cx="579" cy="138" r="84" fill="#ffbd46"/>
+<rect x="0" y="268" width="800" height="202" fill="#17647b"/>
+<path d="M672 294l97 2 -50 2Z" fill="#17647b"/>
+<path d="M723 367l57 2 -50 2Z" fill="#fff1cd"/>
+<path d="M479 366l54 2 -50 2Z" fill="#fff1cd"/>
+<path d="M749 457l77 2 -50 2Z" fill="#fff1cd"/>
+<path d="M794 335l40 2 -50 2Z" fill="#fff1cd"/>
+<path d="M44 439l95 2 -50 2Z" fill="#17647b"/>
+<path d="M743 343l18 2 -50 2Z" fill="#17647b"/>
+<path d="M62 389l70 2 -50 2Z" fill="#fff1cd"/>
+<path d="M46 282l88 2 -50 2Z" fill="#17647b"/>
+<path d="M96 457l27 2 -50 2Z" fill="#fff1cd"/>
+<path d="M502 297l78 2 -50 2Z" fill="#fff1cd"/>
+<path d="M699 336l24 2 -50 2Z" fill="#17647b"/>
+<path d="M406 289l24 2 -50 2Z" fill="#17647b"/>
+<path d="M417 388l57 2 -50 2Z" fill="#fff1cd"/>
+<path d="M38 323l40 2 -50 2Z" fill="#17647b"/>
+<path d="M192 410l47 2 -50 2Z" fill="#fff1cd"/>
+<path d="M321 301l29 2 -50 2Z" fill="#fff1cd"/>
+<path d="M612 293l45 2 -50 2Z" fill="#fff1cd"/>
+<path d="M451 412l63 2 -50 2Z" fill="#17647b"/>
+<path d="M433 420l66 2 -50 2Z" fill="#fff1cd"/>
+<path d="M743 277l57 2 -50 2Z" fill="#17647b"/>
+<path d="M229 415l32 2 -50 2Z" fill="#fff1cd"/>
+<path d="M319 397l29 2 -50 2Z" fill="#17647b"/>
+<path d="M412 354l34 2 -50 2Z" fill="#fff1cd"/>
+<path d="M549 294l78 2 -50 2Z" fill="#fff1cd"/>
+<path d="M713 295l72 2 -50 2Z" fill="#fff1cd"/>
+<path d="M282 289l81 2 -50 2Z" fill="#fff1cd"/>
+<path d="M49 454l43 2 -50 2Z" fill="#17647b"/>
+<path d="M382 299l27 2 -50 2Z" fill="#17647b"/>
+<path d="M787 354l66 2 -50 2Z" fill="#fff1cd"/>
+<path d="M0 382Q369 225 800 365V470H0Z" fill="#ffbd46"/>
+<path d="M244 209Q402 290 531 181L610 162 564 224Q443 385 244 209M532 188Q558 95 638 114Z" fill="#112f45"/>
+<circle cx="318" cy="242" r="5" fill="#fff1cd"/>
+<text x="36" y="88" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-3">Guerrero Negro</text>
+<text x="36" y="123" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="21" font-weight="900" letter-spacing="5">BAJA CALIFORNIA SUR</text>
+</svg>

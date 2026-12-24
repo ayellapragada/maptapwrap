@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470">
+<rect x="0" y="0" width="800" height="470" fill="#f5b361"/>
+<circle cx="622" cy="156" r="116" fill="#ed482a"/>
+<path d="M0 340Q212 89 484 273T890 116V470H0Z" fill="#17647b"/>
+<path d="M0 257Q324 414 800 191V470H0Z" fill="#112f45"/>
+<rect x="106" y="328" width="126" height="54" fill="#fff1cd"/>
+<path d="M96 328q73 -104 146 0Z" fill="#fff1cd"/>
+<rect x="100" y="321" width="138" height="12" fill="#ed482a"/>
+<rect x="156" y="342" width="24" height="40" fill="#ed482a"/>
+<rect x="332" y="362" width="126" height="54" fill="#fff1cd"/>
+<path d="M322 362q73 -104 146 0Z" fill="#fff1cd"/>
+<rect x="326" y="355" width="138" height="12" fill="#ed482a"/>
+<rect x="382" y="376" width="24" height="40" fill="#ed482a"/>
+<rect x="529" y="300" width="126" height="54" fill="#fff1cd"/>
+<path d="M519 300q73 -104 146 0Z" fill="#fff1cd"/>
+<rect x="523" y="293" width="138" height="12" fill="#ed482a"/>
+<rect x="579" y="314" width="24" height="40" fill="#ed482a"/>
+<text x="36" y="88" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-3">Ordos</text>
+<text x="36" y="123" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="21" font-weight="900" letter-spacing="5">INNER MONGOLIA</text>
+</svg>

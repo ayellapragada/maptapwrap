@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470">
+<rect x="0" y="0" width="800" height="470" fill="#ff9d72"/>
+<circle cx="291" cy="217" r="67" fill="#ffbd46"/>
+<path d="M0 310L128 204 207 268 369 151 427 207 585 98 800 282V470H0Z" fill="#17647b"/>
+<path d="M470 186L585 98 706 202 603 145 620 177 565 137Z M300 201L369 151 421 203 367 175Z" fill="#fff1cd"/>
+<rect x="0" y="303" width="800" height="167" fill="#38b6ac"/>
+<path d="M637 374l63 2 -50 2Z" fill="#fff1cd"/>
+<path d="M476 372l24 2 -50 2Z" fill="#fff1cd"/>
+<path d="M115 404l78 2 -50 2Z" fill="#fff1cd"/>
+<path d="M389 448l31 2 -50 2Z" fill="#fff1cd"/>
+<path d="M13 364l70 2 -50 2Z" fill="#17647b"/>
+<path d="M186 408l38 2 -50 2Z" fill="#fff1cd"/>
+<path d="M142 467l97 2 -50 2Z" fill="#17647b"/>
+<path d="M129 342l18 2 -50 2Z" fill="#fff1cd"/>
+<path d="M214 364l39 2 -50 2Z" fill="#fff1cd"/>
+<path d="M296 389l43 2 -50 2Z" fill="#fff1cd"/>
+<path d="M186 359l67 2 -50 2Z" fill="#17647b"/>
+<path d="M22 401l71 2 -50 2Z" fill="#fff1cd"/>
+<path d="M149 376l26 2 -50 2Z" fill="#17647b"/>
+<path d="M308 463l93 2 -50 2Z" fill="#fff1cd"/>
+<path d="M610 395l26 2 -50 2Z" fill="#17647b"/>
+<path d="M363 387l79 2 -50 2Z" fill="#17647b"/>
+<path d="M189 432l78 2 -50 2Z" fill="#fff1cd"/>
+<path d="M58 374l20 2 -50 2Z" fill="#17647b"/>
+<path d="M413 313l88 2 -50 2Z" fill="#17647b"/>
+<path d="M374 405l92 2 -50 2Z" fill="#fff1cd"/>
+<path d="M463 320l41 2 -50 2Z" fill="#fff1cd"/>
+<path d="M121 371l77 2 -50 2Z" fill="#17647b"/>
+<path d="M524 399l85 2 -50 2Z" fill="#17647b"/>
+<path d="M794 427l31 2 -50 2Z" fill="#17647b"/>
+<path d="M302 318l73 2 -50 2Z" fill="#fff1cd"/>
+<path d="M213 396l83 2 -50 2Z" fill="#17647b"/>
+<path d="M151 396l53 2 -50 2Z" fill="#fff1cd"/>
+<path d="M319 390l57 2 -50 2Z" fill="#fff1cd"/>
+<path d="M80 469l37 2 -50 2Z" fill="#17647b"/>
+<path d="M495 350l24 2 -50 2Z" fill="#fff1cd"/>
+<g transform="translate(125 364)">
+<path d="M0 0H222L185 26H39Z" fill="#112f45"/>
+<path d="M124 -195V-10H14Z" fill="#fff1cd"/>
+<path d="M133 -139V-10H212Z" fill="#ed482a"/>
+</g>
+<path d="M777 470Q590 274 648 112Q544 263 690 470Z" fill="#112f45"/>
+<path transform="translate(642 128) rotate(0)" fill="#112f45" d="M0 0Q94 -68 192 45L116 16 140 40 75 12 89 32Z"/>
+<path transform="translate(642 128) rotate(38)" fill="#112f45" d="M0 0Q94 -68 192 45L116 16 140 40 75 12 89 32Z"/>
+<path transform="translate(642 128) rotate(84)" fill="#112f45" d="M0 0Q94 -68 192 45L116 16 140 40 75 12 89 32Z"/>
+<path transform="translate(642 128) rotate(135)" fill="#112f45" d="M0 0Q94 -68 192 45L116 16 140 40 75 12 89 32Z"/>
+<path transform="translate(642 128) rotate(173)" fill="#112f45" d="M0 0Q94 -68 192 45L116 16 140 40 75 12 89 32Z"/>
+<path transform="translate(642 128) rotate(218)" fill="#112f45" d="M0 0Q94 -68 192 45L116 16 140 40 75 12 89 32Z"/>
+<text x="36" y="88" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-3">Nouméa</text>
+<text x="36" y="123" fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-size="21" font-weight="900" letter-spacing="5">NEW CALEDONIA</text>
+</svg>

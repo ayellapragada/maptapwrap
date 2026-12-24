@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 -450 680 920" width="680" height="920">
+<g fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-weight="900">
+<rect x="0" y="-450" width="800" height="451" fill="#9dded4"/>
+<text x="98" y="-303" font-size="75" letter-spacing="-3">Guerrero Negro</text>
+<text x="102" y="-252" font-size="24" letter-spacing="5">BAJA CALIFORNIA SUR</text>
+<path fill="#fff1cd" d="M55 -36L534 -137 55 -28ZM55 -24L537 -133 55 -19Z"/>
+<path transform="translate(536 -139) rotate(-10) scale(.8)" d="M0 0l44 -6 -35 -39 14 -2 64 38 39 -2q28 8 0 14l-39 1 -62 43 -14 -1 34 -40 -46 -3 -13 12 -10 0 8 -17 -8 -19 10 0Z"/>
+<path d="M65 -168h218l-59 -4 -45 -13 -38 11Z M368 -37h270l-64 -5 -78 -10 -33 9Z" fill="#fff1cd" opacity=".48"/>
+</g>
+<rect x="0" y="0" width="800" height="470" fill="#9dded4"/>
+<circle cx="579" cy="138" r="84" fill="#ffbd46"/>
+<rect x="0" y="268" width="800" height="202" fill="#17647b"/>
+<path d="M672 294l97 2 -50 2Z" fill="#17647b"/>
+<path d="M723 367l57 2 -50 2Z" fill="#fff1cd"/>
+<path d="M479 366l54 2 -50 2Z" fill="#fff1cd"/>
+<path d="M749 457l77 2 -50 2Z" fill="#fff1cd"/>
+<path d="M794 335l40 2 -50 2Z" fill="#fff1cd"/>
+<path d="M44 439l95 2 -50 2Z" fill="#17647b"/>
+<path d="M743 343l18 2 -50 2Z" fill="#17647b"/>
+<path d="M62 389l70 2 -50 2Z" fill="#fff1cd"/>
+<path d="M46 282l88 2 -50 2Z" fill="#17647b"/>
+<path d="M96 457l27 2 -50 2Z" fill="#fff1cd"/>
+<path d="M502 297l78 2 -50 2Z" fill="#fff1cd"/>
+<path d="M699 336l24 2 -50 2Z" fill="#17647b"/>
+<path d="M406 289l24 2 -50 2Z" fill="#17647b"/>
+<path d="M417 388l57 2 -50 2Z" fill="#fff1cd"/>
+<path d="M38 323l40 2 -50 2Z" fill="#17647b"/>
+<path d="M192 410l47 2 -50 2Z" fill="#fff1cd"/>
+<path d="M321 301l29 2 -50 2Z" fill="#fff1cd"/>
+<path d="M612 293l45 2 -50 2Z" fill="#fff1cd"/>
+<path d="M451 412l63 2 -50 2Z" fill="#17647b"/>
+<path d="M433 420l66 2 -50 2Z" fill="#fff1cd"/>
+<path d="M743 277l57 2 -50 2Z" fill="#17647b"/>
+<path d="M229 415l32 2 -50 2Z" fill="#fff1cd"/>
+<path d="M319 397l29 2 -50 2Z" fill="#17647b"/>
+<path d="M412 354l34 2 -50 2Z" fill="#fff1cd"/>
+<path d="M549 294l78 2 -50 2Z" fill="#fff1cd"/>
+<path d="M713 295l72 2 -50 2Z" fill="#fff1cd"/>
+<path d="M282 289l81 2 -50 2Z" fill="#fff1cd"/>
+<path d="M49 454l43 2 -50 2Z" fill="#17647b"/>
+<path d="M382 299l27 2 -50 2Z" fill="#17647b"/>
+<path d="M787 354l66 2 -50 2Z" fill="#fff1cd"/>
+<path d="M0 382Q369 225 800 365V470H0Z" fill="#ffbd46"/>
+<path d="M244 209Q402 290 531 181L610 162 564 224Q443 385 244 209M532 188Q558 95 638 114Z" fill="#112f45"/>
+<circle cx="318" cy="242" r="5" fill="#fff1cd"/>
+</svg>

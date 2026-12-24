@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 -450 680 920" width="680" height="920">
+<g fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-weight="900">
+<rect x="0" y="-450" width="800" height="451" fill="#93d8d4"/>
+<text x="98" y="-303" font-size="81" letter-spacing="-3">Swift Current</text>
+<text x="102" y="-252" font-size="24" letter-spacing="5">SASKATCHEWAN</text>
+<path fill="#fff1cd" d="M55 -36L534 -137 55 -28ZM55 -24L537 -133 55 -19Z"/>
+<path transform="translate(536 -139) rotate(-10) scale(.8)" d="M0 0l44 -6 -35 -39 14 -2 64 38 39 -2q28 8 0 14l-39 1 -62 43 -14 -1 34 -40 -46 -3 -13 12 -10 0 8 -17 -8 -19 10 0Z"/>
+<path d="M65 -168h218l-59 -4 -45 -13 -38 11Z M368 -37h270l-64 -5 -78 -10 -33 9Z" fill="#fff1cd" opacity=".48"/>
+</g>
+<rect x="0" y="0" width="800" height="470" fill="#93d8d4"/>
+<circle cx="585" cy="133" r="95" fill="#ffbd46"/>
+<path d="M0 250Q300 135 800 265V470H0Z" fill="#17647b"/>
+<path d="M0 302Q400 181 800 260V470H0Z" fill="#ffbd46"/>
+<path d="M507 252L-600 470h80Z" fill="#ed482a"/>
+<path d="M507 252L-415 470h80Z" fill="#ed482a"/>
+<path d="M507 252L-230 470h80Z" fill="#ed482a"/>
+<path d="M507 252L-45 470h80Z" fill="#ed482a"/>
+<path d="M507 252L140 470h80Z" fill="#ed482a"/>
+<path d="M507 252L325 470h80Z" fill="#ed482a"/>
+<path d="M507 252L510 470h80Z" fill="#ed482a"/>
+<path d="M507 252L695 470h80Z" fill="#ed482a"/>
+<path d="M507 252L880 470h80Z" fill="#ed482a"/>
+<path d="M507 252L1065 470h80Z" fill="#ed482a"/>
+<path d="M507 252L1250 470h80Z" fill="#ed482a"/>
+<path d="M507 252L1435 470h80Z" fill="#ed482a"/>
+<rect x="495" y="157" width="88" height="122" fill="#fff1cd"/>
+<path d="M495 158v-44l50 -41 38 43v42Z" fill="#112f45"/>
+<rect x="542" y="157" width="41" height="122" fill="#17647b"/>
+<rect x="603" y="157" width="88" height="122" fill="#fff1cd"/>
+<path d="M603 158v-44l50 -41 38 43v42Z" fill="#112f45"/>
+<rect x="650" y="157" width="41" height="122" fill="#17647b"/>
+</svg>

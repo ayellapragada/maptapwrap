@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 -450 680 920" width="680" height="920">
+<g fill="#112f45" font-family="Helvetica Neue,Arial,sans-serif" font-weight="900">
+<rect x="0" y="-450" width="800" height="451" fill="#91d7dd"/>
+<text x="98" y="-303" font-size="55" letter-spacing="-3">Villa las Estrellas</text>
+<text x="102" y="-252" font-size="24" letter-spacing="5">ANTARCTICA</text>
+<path fill="#fff1cd" d="M55 -36L534 -137 55 -28ZM55 -24L537 -133 55 -19Z"/>
+<path transform="translate(536 -139) rotate(-10) scale(.8)" d="M0 0l44 -6 -35 -39 14 -2 64 38 39 -2q28 8 0 14l-39 1 -62 43 -14 -1 34 -40 -46 -3 -13 12 -10 0 8 -17 -8 -19 10 0Z"/>
+<path d="M65 -168h218l-59 -4 -45 -13 -38 11Z M368 -37h270l-64 -5 -78 -10 -33 9Z" fill="#fff1cd" opacity=".48"/>
+</g>
+<rect x="0" y="0" width="800" height="470" fill="#91d7dd"/>
+<circle cx="596" cy="133" r="92" fill="#fff1cd"/>
+<path d="M0 310L128 204 207 268 369 151 427 207 585 98 800 282V470H0Z" fill="#5597b8"/>
+<path d="M470 186L585 98 706 202 603 145 620 177 565 137Z M300 201L369 151 421 203 367 175Z" fill="#fff1cd"/>
+<path d="M0 281L800 190V470H0Z" fill="#fff1cd"/>
+<path d="M0 409L674 315 481 379 800 344V470H0Z" fill="#38b6ac"/>
+<rect x="208" y="260" width="111" height="66" fill="#ed482a"/>
+<rect x="223" y="280" width="40" height="20" fill="#112f45"/>
+<rect x="283" y="271" width="22" height="55" fill="#112f45"/>
+<rect x="202" y="251" width="123" height="12" fill="#112f45"/>
+<rect x="360" y="260" width="111" height="66" fill="#ed482a"/>
+<rect x="375" y="280" width="40" height="20" fill="#112f45"/>
+<rect x="435" y="271" width="22" height="55" fill="#112f45"/>
+<rect x="354" y="251" width="123" height="12" fill="#112f45"/>
+<rect x="497" y="260" width="111" height="66" fill="#ed482a"/>
+<rect x="512" y="280" width="40" height="20" fill="#112f45"/>
+<rect x="572" y="271" width="22" height="55" fill="#112f45"/>
+<rect x="491" y="251" width="123" height="12" fill="#112f45"/>
+<rect x="678" y="150" width="6" height="155" fill="#112f45"/>
+<path d="M678 150l-103 23 103 15Z" fill="#ed482a"/>
+</svg>
